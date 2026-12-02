@@ -1,0 +1,11 @@
+{
+  "name": "eloise-carvalho-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio acadêmico de Eloise Carvalho — Medicina, UESPI",
+  "scripts": {
+    "dev": "python3 -m http.server 8789 --bind 127.0.0.1",
+    "check": "node --check app.js"
+  },
+  "repository": { "type": "git", "url": "https://github.com/agenciadamkt/eloisecarvalho.git" }
+}
