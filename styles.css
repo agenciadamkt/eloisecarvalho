@@ -289,3 +289,8 @@ body{background:white}
 
 .exanthem-list{padding-left:22px;margin:12px 0 20px}.exanthem-list li{padding:8px 0;font-size:15px;line-height:1.7}.exanthem-takeaway{padding:16px 18px;border-left:3px solid var(--yellow);background:#fff8e5;border-radius:0 8px 8px 0;font-weight:550}
 @media(max-width:600px){.exanthem-list li{font-size:14px}}
+/* Galeria da maternidade: molduras iguais, sem cortar as fotos. */
+#panel-casos .photo-grid:has(.maternity-facade){grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+#panel-casos .photo-grid:has(.maternity-facade) figure{display:flex;flex-direction:column}
+#panel-casos .photo-grid:has(.maternity-facade) figure img{width:100%;height:auto;aspect-ratio:4/3;max-height:none;object-fit:contain;background:#f6f5f4}
+@media(max-width:600px){#panel-casos .photo-grid:has(.maternity-facade){grid-template-columns:1fr}}
