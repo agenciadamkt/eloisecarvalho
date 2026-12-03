@@ -35,6 +35,26 @@
   }
   readHash();
   window.addEventListener('hashchange', readHash);
+  const photoDialog = document.getElementById('photo-dialog');
+  const largePhoto = document.getElementById('photo-large');
+  const photoCaption = document.getElementById('photo-caption');
+  let photoOpener;
+  document.querySelectorAll('#panel-casos .photo-grid:has(.maternity-facade) img').forEach(img => {
+    img.addEventListener('click', () => {
+      photoOpener = img;
+      largePhoto.src = img.currentSrc || img.src;
+      largePhoto.alt = img.alt;
+      photoCaption.textContent = img.alt;
+      photoDialog.showModal();
+      photoDialog.querySelector('.photo-close').focus();
+    });
+    img.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); img.click(); }
+    });
+  });
+  photoDialog.querySelector('.photo-close').addEventListener('click', () => photoDialog.close());
+  photoDialog.addEventListener('click', event => { if (event.target === photoDialog) photoDialog.close(); });
+  photoDialog.addEventListener('close', () => { largePhoto.removeAttribute('src'); photoOpener?.focus(); });
   const dialog = document.getElementById('pdf-dialog');
   const frame = document.getElementById('pdf-frame');
   const titles = {
