@@ -2,7 +2,7 @@
   'use strict';
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   const panels = [...document.querySelectorAll('[role="tabpanel"]')];
-  const names = ['casos', 'boneco', 'diarreia', 'folders'];
+  const names = ['casos', 'boneco', 'folders'];
   function activateTab(name, { focus = false, updateHash = false } = {}) {
     if (!names.includes(name)) return;
     tabs.forEach(tab => {

@@ -280,3 +280,5 @@ body{background:white}
 @media(max-width:360px){.tab{font-size:12px}
 .tab-subtitle{font-size:12px}
 }
+
+.case-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin:18px 0;line-height:1.7}.case-card h4{font-size:24px;margin-bottom:14px}.case-card h5{font-size:17px;margin-bottom:13px}.case-card p{font-size:15px;margin:12px 0}.case-card ol{padding-left:24px}.case-card li{padding:5px 0 8px}.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}.photo-grid figure{margin:0;background:#f6f5f4;border-radius:8px;overflow:hidden}.photo-grid img{display:block;width:100%;max-height:340px;object-fit:cover}.photo-grid figcaption{padding:9px 12px;font-size:12px;color:#615d59}.case-card .material-note{font-size:12px}.case-card .button{margin-top:12px}@media(max-width:600px){.photo-grid{grid-template-columns:1fr}.case-card{padding:18px}.case-card p,.case-card li{font-size:14px}}
