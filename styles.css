@@ -286,3 +286,6 @@ body{background:white}
 .photo-grid .maternity-facade img{max-height:520px;object-fit:contain;background:#f6f5f4}
 
 .photo-grid .full-photo img{width:100%;height:auto;max-height:none;object-fit:contain}
+
+.exanthem-list{padding-left:22px;margin:12px 0 20px}.exanthem-list li{padding:8px 0;font-size:15px;line-height:1.7}.exanthem-takeaway{padding:16px 18px;border-left:3px solid var(--yellow);background:#fff8e5;border-radius:0 8px 8px 0;font-weight:550}
+@media(max-width:600px){.exanthem-list li{font-size:14px}}
