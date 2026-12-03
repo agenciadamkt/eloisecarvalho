@@ -2,7 +2,7 @@
   'use strict';
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   const panels = [...document.querySelectorAll('[role="tabpanel"]')];
-  const names = ['casos', 'boneco', 'folders'];
+  const names = ['casos', 'boneco', 'campanha', 'folders'];
   function activateTab(name, { focus = false, updateHash = false } = {}) {
     if (!names.includes(name)) return;
     tabs.forEach(tab => {
@@ -39,7 +39,7 @@
   const largePhoto = document.getElementById('photo-large');
   const photoCaption = document.getElementById('photo-caption');
   let photoOpener;
-  document.querySelectorAll('#panel-casos .photo-grid:has(.maternity-facade) img, #panel-boneco .photo-grid img').forEach(img => {
+  document.querySelectorAll('#panel-casos .photo-grid:has(.maternity-facade) img, #panel-boneco .photo-grid img, #panel-campanha .photo-grid img').forEach(img => {
     if (!img.hasAttribute('tabindex')) img.tabIndex = 0;
     if (!img.hasAttribute('role')) img.setAttribute('role', 'button');
     if (!img.hasAttribute('aria-label')) img.setAttribute('aria-label', `Ampliar foto: ${img.alt || 'imagem da prática'}`);

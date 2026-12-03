@@ -309,3 +309,5 @@ body{background:white}
 @media(prefers-reduced-motion:reduce){#panel-casos .photo-grid:has(.maternity-facade) img{transition:none}}
 
 #panel-boneco .photo-grid img{cursor:zoom-in;transition:transform .2s ease,filter .2s ease}#panel-boneco .photo-grid figure{overflow:hidden}#panel-boneco .photo-grid figure:hover img{transform:scale(1.012);filter:saturate(1.035)}@media(prefers-reduced-motion:reduce){#panel-boneco .photo-grid img{transition:none}}
+
+#panel-campanha .photo-grid img{cursor:zoom-in;transition:transform .2s ease,filter .2s ease}#panel-campanha .photo-grid figure{overflow:hidden}#panel-campanha .photo-grid figure:hover img{transform:scale(1.012);filter:saturate(1.035)}@media(prefers-reduced-motion:reduce){#panel-campanha .photo-grid img{transition:none}}
